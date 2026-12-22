@@ -137,6 +137,9 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
+import GitHubExplorer from "./pages/GitHubExplorer";
+
+
 function AnimatedRoutes() {
   const location = useLocation();
 
@@ -147,6 +150,7 @@ function AnimatedRoutes() {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
+        <Route path="/github" element={<GitHubExplorer />} />
       </Routes>
     </div>
   );
@@ -156,6 +160,7 @@ function App() {
   return (
     <>
       <Navbar />
+      
       <AnimatedRoutes />
       <Footer />
     </>
